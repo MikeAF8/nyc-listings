@@ -1,0 +1,19 @@
+<!-- Right side: interactive map and listing detail panel -->
+  <div id="mapwrap">
+    <div id="map"></div>
+    <!-- Vertical zoom slider: drag up to zoom in, down to zoom out -->
+    <div id="zoomctl">
+      <button id="zoomInBtn" title="Zoom in" aria-label="Zoom in">+</button>
+      <div id="zslidewrap">
+        <input type="range" id="zslider" min="9" max="19" step="0.25" value="11"
+               aria-label="Map zoom level" title="Drag up to zoom in, down to zoom out">
+      </div>
+      <button id="zoomOutBtn" title="Zoom out" aria-label="Zoom out">−</button>
+    </div>
+    <!-- DETAIL PANEL -->
+    <div id="detail" role="dialog" aria-label="Listing details">
+      <button class="close" id="detailClose" aria-label="Close listing details">×</button>
+      <div class="dhead" id="detailHead"></div>
+      <div class="dbody" id="detailBody"></div>
+    </div>
+  </div>

@@ -1,0 +1,20 @@
+<!-- Reusable replacement for the browser's native confirm() popup. -->
+<div class="modal-back" id="confirmModal">
+  <div
+    class="modal confirm-modal"
+    role="alertdialog"
+    aria-modal="true"
+    aria-labelledby="confirmTitle"
+    aria-describedby="confirmMsg"
+  >
+    <div class="confirm-body">
+      <div class="confirm-icon" id="confirmIcon">⚠</div>
+      <div class="mhead" id="confirmTitle" style="border:none;padding:0 0 6px;">Are you sure?</div>
+      <div id="confirmMsg" class="confirm-msg"></div>
+    </div>
+    <div class="mfoot">
+      <button class="btn" id="confirmCancelBtn" style="flex:none;">Cancel</button>
+      <button class="btn danger" id="confirmOkBtn" style="flex:none;">Delete</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NYC Listings — Live Property Map</title>
+
+  <!-- Leaflet provides the interactive map. -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"
+  >
+
+  <!--
+    Our CSS is split by responsibility so each file is easier to learn.
+
+    ORDER MATTERS:
+    1. Base defaults
+    2. Large page layout
+    3. Reusable components
+    4. Theme overrides
+    5. Responsive/mobile overrides
+  -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!--
+  BEGINNER NOTE: HTML PARTIALS
+
+  This file is now the page "shell" instead of containing every section.
+
+  server.js replaces the include-marker lines below with HTML from the
+  matching file in the partials folder BEFORE sending the page to Chrome.
+
+  This keeps each HTML file focused on one part of the interface.
+-->
+
+{{> partials/header.html }}
+
+<div id="layout">
+  {{> partials/sidebar.html }}
+  {{> partials/map-and-detail.html }}
+</div>
+
+{{> partials/footer.html }}
+
+{{> partials/admin-login-modal.html }}
+{{> partials/custom-listing-modal.html }}
+{{> partials/confirmation-modal.html }}
+{{> partials/toast.html }}
+
+<!--
+  Leaflet must load before map.js because map.js uses the Leaflet "L" object.
+-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+<!--
+  Browser JavaScript is split by responsibility.
+
+  ORDER MATTERS because these are normal browser scripts rather than ES modules.
+  main.js loads last and starts the application.
+-->
+<script src="js/state.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/data.js"></script>
+<script src="js/map.js"></script>
+<script src="js/listings.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

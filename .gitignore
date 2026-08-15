@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+*.log
+data/rentcast_listings.csv
+data/custom_listings.csv
+data/rentcast_meta.json

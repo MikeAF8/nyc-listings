@@ -1,0 +1,32 @@
+<!-- Left side: filters, stats, and listing list -->
+  <div id="sidebar">
+    <div class="tabs" role="tablist" aria-label="Sidebar sections">
+      <button
+        type="button"
+        class="tab active"
+        id="tab-filters"
+        role="tab"
+        aria-selected="true"
+        aria-controls="pane-filters"
+        data-tab="filters"
+      >
+        Filters &amp; Summary
+      </button>
+
+      <button
+        type="button"
+        class="tab"
+        id="tab-list"
+        role="tab"
+        aria-selected="false"
+        aria-controls="pane-list"
+        data-tab="list"
+      >
+        Listings <span id="listCount"></span>
+      </button>
+    </div>
+
+    {{> partials/filters-summary.html }}
+
+    {{> partials/listings-panel.html }}
+  </div>

@@ -1,0 +1,155 @@
+<!-- FILTERS TAB -->
+    <div class="tabpane active" id="pane-filters" role="tabpanel" aria-labelledby="tab-filters">
+      <div class="fgroup">
+        <label class="title">Search</label>
+        <input
+          type="text"
+          id="fSearch"
+          placeholder="Address, neighborhood, or ID…"
+          aria-label="Search by address, neighborhood, or listing ID"
+        >
+      </div>
+      <div class="fgroup">
+        <label class="title">Borough</label>
+        <div class="chips" id="fBorough"></div>
+      </div>
+      <div class="fgroup">
+        <label class="title">Property type</label>
+        <div class="chips" id="fType"></div>
+      </div>
+      <div class="fgroup">
+        <label class="title">Status</label>
+        <div class="chips" id="fStatus"></div>
+      </div>
+      <div class="fgroup">
+        <label class="title">Price range ($)</label>
+        <div class="row2">
+          <input
+            type="number"
+            id="fPriceMin"
+            placeholder="Min"
+            min="0"
+            step="10000"
+            aria-label="Minimum price in dollars"
+          >
+          <input
+            type="number"
+            id="fPriceMax"
+            placeholder="Max"
+            min="0"
+            step="10000"
+            aria-label="Maximum price in dollars"
+          >
+        </div>
+      </div>
+      <div class="fgroup row2">
+        <div>
+          <label class="title">Min bedrooms</label>
+          <select id="fBeds" aria-label="Minimum bedrooms">
+            <option value="0">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+        <div>
+          <label class="title">Min opportunity score: <span id="fScoreVal">0</span></label>
+          <input type="range" id="fScore" min="0" max="100" value="0" step="5" aria-label="Minimum opportunity score">
+        </div>
+      </div>
+      <!-- LISTING SOURCE FILTER
+           Both boxes start checked, so the app initially shows everything.
+
+           Uncheck "Fetched listings" to see only listings you added yourself.
+           Uncheck "Custom listings" to see only the fetched provider data.
+      -->
+      <div class="fgroup">
+        <label class="title">Listing source</label>
+
+        <div class="source-filter-options">
+          <label class="checkline">
+            <input
+              type="checkbox"
+              id="fSourceFetched"
+              checked
+            >
+            Fetched listings
+            (<span id="fSourceFetchedCount">0</span>)
+          </label>
+
+          <label class="checkline">
+            <input
+              type="checkbox"
+              id="fSourceCustom"
+              checked
+            >
+            Custom listings
+            (<span id="fSourceCustomCount">0</span>)
+          </label>
+        </div>
+      </div>
+
+      <div class="fgroup">
+        <label class="checkline">
+          <input type="checkbox" id="fShortlist">
+          Shortlisted only (<span id="slCount">0</span>)
+        </label>
+      </div>
+      <div class="fgroup">
+        <button class="linkbtn" id="clearFilters">Clear all filters</button>
+      </div>
+
+      <hr style="border:none;border-top:1px solid var(--border-color);margin:6px 0 14px;">
+
+      <label class="section-label">Summary of listings in view</label>
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="v" id="stCount">–</div>
+          <div class="k">Listings shown</div>
+        </div>
+        <div class="stat">
+          <div class="v" id="stStrong">–</div>
+          <div class="k">Strong opportunities (score ≥ 70)</div>
+        </div>
+        <div class="stat">
+          <div class="v" id="stMedPrice">–</div>
+          <div class="k">Median price</div>
+        </div>
+        <div class="stat">
+          <div class="v" id="stMedPpsf">–</div>
+          <div class="k">Median $/sq ft</div>
+        </div>
+        <div class="stat">
+          <div class="v" id="stMedDom">–</div>
+          <div class="k">Median days on market</div>
+        </div>
+        <div class="stat">
+          <div class="v" id="stTotVal">–</div>
+          <div class="k">Combined list value</div>
+        </div>
+      </div>
+
+      <label class="section-label compact">Borough comparison (current filters)</label>
+      <table class="btable" id="boroughTable">
+        <thead>
+          <tr>
+            <th>Borough</th>
+            <th>Shown</th>
+            <th>Med. $/sqft</th>
+            <th>Med. price</th>
+            <th>Strong</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="hint">
+        Click a borough row to zoom the map to it.
+        The <b>opportunity score</b> compares each listing only against
+        other listings <b>in its own borough</b>. With the live feed it
+        uses asking $/sq ft, seller-motivation signals, and HOA carrying
+        costs. Transit is included only when a data source actually
+        supplies a transit score. A high price never raises a score.
+      </div>
+    </div>

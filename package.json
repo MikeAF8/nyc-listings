@@ -1,0 +1,12 @@
+{
+  "name": "nyc-listings",
+  "version": "4.0.0",
+  "private": true,
+  "description": "NYC property listings map with weekly per-borough RentCast CSV refreshes, separate custom listings CSV, and server-side admin sessions",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

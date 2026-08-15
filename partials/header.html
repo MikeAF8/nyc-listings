@@ -1,0 +1,47 @@
+<header>
+  <select id="themeSel" class="theme-sel" title="Color theme" aria-label="Color theme">
+    <option value="light">☀ Light</option>
+    <option value="night">🌙 Night</option>
+    <option value="blueprint">📐 Blueprint</option>
+    <option value="contrast">◐ High contrast</option>
+  </select>
+  <div>
+    <h1>NYC Listings</h1>
+    <div class="sub">Residential listings across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island</div>
+  </div>
+  <span class="admin-badge" id="adminBadge">ADMIN</span>
+  <span class="source-badge" id="dataSourceBadge">WEEKLY CSV</span>
+  <div class="spacer"></div>
+  <button
+    class="hbtn"
+    id="refreshDataBtn"
+    title="Check the saved CSVs. RentCast makes one request per NYC borough only when a new week begins."
+  >
+    Check weekly update
+  </button>
+  <button
+    class="hbtn"
+    id="exportShortlistBtn"
+    title="Download the current shortlist as CSV"
+  >
+    Export shortlist CSV
+  </button>
+  <button class="hbtn admin-only" id="addBtn">+ Add listing</button>
+  <button class="hbtn admin-only" id="exportCsvBtn">Export data CSV</button>
+  <button class="hbtn admin-only" id="exportJsonBtn">Export data JSON</button>
+  <button
+    class="hbtn admin-only"
+    id="downloadRentcastCsvBtn"
+    title="Download the server's current RentCast CSV snapshot"
+  >
+    RentCast CSV
+  </button>
+  <button
+    class="hbtn admin-only"
+    id="downloadCustomCsvBtn"
+    title="Download the server's custom listings CSV"
+  >
+    Custom CSV
+  </button>
+  <button class="hbtn" id="adminBtn">Admin sign in</button>
+</header>

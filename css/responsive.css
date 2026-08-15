@@ -1,0 +1,148 @@
+/* ============================================================
+   RESPONSIVE.CSS
+   ============================================================
+
+   This file contains screen-size and touch-device adjustments.
+
+   It is loaded LAST so these rules can override the normal desktop
+   layout when the screen becomes smaller or a touch device is used.
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  #sidebar {
+    width: 300px;
+    min-width: 260px;
+  }
+  #detail {
+    width: 300px;
+  }
+  header {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  header h1 {
+    font-size: 15px;
+  }
+  .hbtn {
+    padding: 6px 9px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  html, body {
+    height: auto;
+    overflow: auto;
+  }
+  
+  html.detail-open, html.detail-open body {
+    overflow: hidden;
+  }
+  body {
+    display: block;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 1500;
+  }
+  header .sub {
+    display: none;
+  }
+  
+  #layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  #mapwrap {
+    order: -1;
+    flex: none;
+    height: 52vh;
+    min-height: 300px;
+    width: 100%;
+  }
+  #sidebar {
+    width: 100%;
+    min-width: 0;
+    flex: none;
+    border-right: none;
+    border-top: 1px solid var(--border-color);
+  }
+  .tabpane {
+    overflow: visible;
+    flex: none;
+    max-height: none;
+  }
+  .tabpane.active {
+    display: block;
+  }
+  
+  #detail {
+    position: fixed;
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    width: auto;
+    max-width: none;
+    max-height: 64vh;
+    border-radius: 12px;
+    z-index: 1600;
+  }
+  #detail .dbody {
+    max-height: calc(64vh - 90px);
+  }
+  
+  #zslidewrap {
+    height: 110px;
+  }
+  #zslider {
+    width: 110px;
+  }
+  #zoomctl button {
+    width: 26px;
+    height: 26px;
+    font-size: 16px;
+  }
+  .legend {
+    max-width: 170px;
+    font-size: 10.5px;
+    line-height: 1.55;
+    padding: 8px 9px;
+  }
+  
+  .formgrid {
+    grid-template-columns: 1fr;
+  }
+  .modal {
+    max-height: 96vh;
+    width: 100%;
+  }
+  .modal-back {
+    padding: 8px;
+  }
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (pointer: coarse) {
+  .chip {
+    padding: 7px 13px;
+    font-size: 13px;
+  }
+  .starbtn {
+    font-size: 20px;
+  }
+  .btn {
+    padding: 10px 12px;
+  }
+  input[type=text],
+  input[type=password],
+  input[type=number],
+  select {
+    padding: 9px 10px;
+    font-size: 14px;
+  }
+}

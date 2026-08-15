@@ -1,0 +1,57 @@
+<div class="modal-back" id="loginModal">
+  <form class="modal login-modal" id="loginForm" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="mhead login-header" id="loginTitle">
+      <div class="login-header-icon" aria-hidden="true">🔐</div>
+
+      <div class="login-header-text">
+        <div class="login-header-title">Administrator sign in</div>
+        <div class="login-header-subtitle">Secure administrator access</div>
+      </div>
+    </div>
+
+    <div class="mbody">
+      <p class="login-intro">
+        Sign in to add, edit, or delete custom listings and to download
+        the stored CSV datasets. RentCast listings remain read-only.
+      </p>
+
+      <div class="login-field">
+        <label for="adminUsername">Username</label>
+        <input
+          type="text"
+          id="adminUsername"
+          autocomplete="username"
+          spellcheck="false"
+          required
+        >
+      </div>
+
+      <div class="login-field">
+        <label for="adminPassword">Password</label>
+        <input
+          type="password"
+          id="adminPassword"
+          autocomplete="current-password"
+          required
+        >
+      </div>
+
+      <label class="checkline login-show-password">
+        <input type="checkbox" id="showAdminPassword">
+        Show password
+      </label>
+
+      <div class="login-error" id="loginErr" role="alert" aria-live="polite"></div>
+
+      <div class="login-help">
+        Your password is checked by the local Node server and is never stored in app.js.
+        Admin sessions expire automatically.
+      </div>
+    </div>
+
+    <div class="mfoot">
+      <button class="btn" type="button" id="loginCancel" style="flex:none;">Cancel</button>
+      <button class="btn primary" type="submit" id="loginSubmit" style="flex:none;">Sign in</button>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,75 @@
+<div class="modal-back" id="formModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+    <div class="mhead" id="formTitle">Add custom listing</div>
+    <div class="mbody">
+      <div class="formgrid">
+        <div><label for="inId">Listing ID</label><input type="text" id="inId" disabled></div>
+        <div><label for="inStatus">Status *</label><select id="inStatus"></select></div>
+        <div class="full"><label for="inAddress">Street address *</label><input type="text" id="inAddress"></div>
+        <div><label for="inBorough">Borough *</label><select id="inBorough"></select></div>
+        <div><label for="inNeighborhood">Neighborhood *</label><input type="text" id="inNeighborhood"></div>
+        <div><label for="inLat">Latitude *</label><input type="number" id="inLat" step="0.000001"></div>
+        <div><label for="inLng">Longitude *</label><input type="number" id="inLng" step="0.000001"></div>
+        <div class="full">
+          <button
+            class="btn"
+            type="button"
+            id="pickOnMap"
+            style="flex:none;width:auto;"
+          >
+            📍 Pick location on map
+          </button>
+
+          <div
+            class="pickhint"
+            id="pickHint"
+            style="display:none;"
+          >
+            Click anywhere on the map to set coordinates and look up the street and neighborhood…
+          </div>
+        </div>
+        <div><label for="inType">Property type *</label><select id="inType"></select></div>
+        <div><label for="inYear">Year built *</label><input type="number" id="inYear" step="1"></div>
+        <div><label for="inBeds">Bedrooms *</label><input type="number" id="inBeds" step="1" min="0"></div>
+        <div><label for="inBaths">Bathrooms *</label><input type="number" id="inBaths" step="0.5" min="0"></div>
+        <div><label for="inSqft">Square feet *</label><input type="number" id="inSqft" step="1" min="1"></div>
+        <div>
+          <label for="inPrice">Listing price ($) *</label>
+          <input
+            type="number"
+            id="inPrice"
+            step="1000"
+            min="1"
+          >
+        </div>
+        <div><label for="inDom">Days on market *</label><input type="number" id="inDom" step="1" min="0"></div>
+        <div><label for="inHoa">HOA monthly ($) *</label><input type="number" id="inHoa" step="1" min="0"></div>
+        <div><label for="inParking">Parking *</label><select id="inParking"></select></div>
+        <div>
+          <label for="inTransit">Transit score (0–100, optional)</label>
+          <input
+            type="number"
+            id="inTransit"
+            step="1"
+            min="0"
+            max="100"
+            placeholder="Not provided"
+          >
+        </div>
+        <div class="full">
+          <label for="inAmen">Amenities (separate with semicolons)</label>
+          <input
+            type="text"
+            id="inAmen"
+            placeholder="e.g. Elevator; Gym; Roof deck"
+          >
+        </div>
+      </div>
+      <div class="ferr" id="formErr" role="alert"></div>
+    </div>
+    <div class="mfoot">
+      <button class="btn" id="formCancel" style="flex:none;">Cancel</button>
+      <button class="btn primary" id="formSave" style="flex:none;">Save listing</button>
+    </div>
+  </div>
+</div>

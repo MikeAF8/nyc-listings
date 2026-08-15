@@ -1,0 +1,293 @@
+/* ============================================================
+   THEMES.CSS
+   ============================================================
+
+   This file contains ONLY theme-specific overrides.
+
+   The default/light theme variables live in base.css.
+
+   Available alternate themes:
+   - Night
+   - Blueprint
+   - High Contrast
+
+   Load this file AFTER components.css so theme rules can override the
+   normal component appearance.
+   ============================================================ */
+
+/* ============================================================
+   NIGHT THEME
+   ============================================================ */
+
+html[data-theme="night"] {
+  --page-background: #0b1220;
+  --panel-background: #131c2e;
+  --text-color: #e2e8f0;
+  --secondary-text-color: #94a3b8;
+  --border-color: #26344b;
+  --primary-color: #3b82f6;
+  --danger-color: #ef4444;
+  --secondary-panel-background: #0f1727;
+  --hover-background: #26344b;
+  --soft-background: #1b2740;
+  --subtle-color: #475569;
+  --header-background: #080d18;
+  --header-text-color: #f1f5f9;
+  --header-subtitle-color: #7c8aa0;
+  --header-button-background: #1e293b;
+  --header-button-border-color: #334155;
+  --header-button-hover-background: #334155;
+  --floating-control-background: rgba(19, 28, 46, 0.94);
+  --focus-ring-color: #1e3a8a;
+}
+
+html[data-theme="night"] .leaflet-tile {
+  filter: invert(1) hue-rotate(180deg) brightness(.92) contrast(.9) saturate(.65);
+}
+
+html[data-theme="night"] .leaflet-container {
+  background: #0b1220;
+}
+
+html[data-theme="night"] .tag.pending {
+  background: #251c47;
+  color: #c4b5fd;
+}
+
+html[data-theme="night"] .tag.reduced {
+  background: #3a2a10;
+  color: #fcd34d;
+}
+
+html[data-theme="night"] .tag.newl {
+  background: #10301c;
+  color: #4ade80;
+}
+
+html[data-theme="night"] .tag.geo {
+  background: #3a1515;
+  color: #f87171;
+}
+
+html[data-theme="night"] .tag.custom {
+  background: #1e1b4b;
+  color: #c7d2fe;
+  border-color: #4338ca;
+}
+
+html[data-theme="night"] .cmp.below {
+  background: #0d2818;
+  color: #4ade80;
+}
+
+html[data-theme="night"] .cmp.above {
+  background: #2d1215;
+  color: #f87171;
+}
+
+html[data-theme="night"] .cmp.at {
+  background: var(--soft-background);
+  color: var(--secondary-text-color);
+}
+
+html[data-theme="night"] .btn.warn {
+  border-color: #7f1d1d;
+}
+
+html[data-theme="night"] .btn.warn:hover {
+  background: #2d1215;
+}
+
+html[data-theme="night"] .confirm-icon {
+  background: #2d1215;
+}
+
+html[data-theme="night"] .admin-badge {
+  background: #2d1215;
+}
+
+html[data-theme="night"] .source-badge {
+  background: #10301c;
+  color: #4ade80;
+  border-color: #166534;
+}
+
+html[data-theme="night"] .source-badge.loading {
+  background: #172554;
+  color: #93c5fd;
+  border-color: #1d4ed8;
+}
+
+html[data-theme="night"] .source-badge.error {
+  background: #3a1515;
+  color: #f87171;
+  border-color: #7f1d1d;
+}
+
+html[data-theme="night"] .login-error {
+  background: #3a1515;
+  border-color: #7f1d1d;
+  color: #f87171;
+}
+
+/* ============================================================
+   BLUEPRINT THEME
+   ============================================================ */
+
+html[data-theme="blueprint"] {
+  --page-background: #dde4eb;
+  --panel-background: #eef2f6;
+  --text-color: #182838;
+  --secondary-text-color: #54708a;
+  --border-color: #bfcdd9;
+  --primary-color: #0e7490;
+  --danger-color: #be123c;
+  --secondary-panel-background: #e5ebf1;
+  --hover-background: #d0dbe4;
+  --soft-background: #e0e8ee;
+  --subtle-color: #9fb4c6;
+  --header-background: #152e3d;
+  --header-text-color: #d9f0fa;
+  --header-subtitle-color: #6f9cb0;
+  --header-button-background: #1e4356;
+  --header-button-border-color: #2e5c72;
+  --header-button-hover-background: #2e5c72;
+  --floating-control-background: rgba(238, 242, 246, 0.95);
+  --focus-ring-color: #67e8f9;
+}
+
+html[data-theme="blueprint"] .leaflet-tile {
+  filter: grayscale(.92) contrast(.95) brightness(1.03);
+}
+
+html[data-theme="blueprint"] .leaflet-container {
+  background: #cdd8e0;
+}
+
+html[data-theme="blueprint"] .tag.pending {
+  background: #e4e0f5;
+  color: #4c3d95;
+}
+
+html[data-theme="blueprint"] .cmp.below {
+  background: #dcefe8;
+  color: #125c42;
+}
+
+html[data-theme="blueprint"] .cmp.above {
+  background: #f6dde3;
+  color: #93223f;
+}
+
+/* ============================================================
+   HIGH-CONTRAST THEME
+   ============================================================ */
+
+html[data-theme="contrast"] {
+  --page-background: #ffffff;
+  --panel-background: #ffffff;
+  --text-color: #000000;
+  --secondary-text-color: #262626;
+  --border-color: #000000;
+  --primary-color: #00218a;
+  --danger-color: #a80000;
+  --secondary-panel-background: #f2f2f2;
+  --hover-background: #d9d9d9;
+  --soft-background: #e8e8e8;
+  --subtle-color: #595959;
+  --header-background: #000000;
+  --header-text-color: #ffffff;
+  --header-subtitle-color: #d9d9d9;
+  --header-button-background: #000000;
+  --header-button-border-color: #ffffff;
+  --header-button-hover-background: #333333;
+  --floating-control-background: rgba(255, 255, 255, 0.98);
+  --focus-ring-color: #00218a;
+}
+
+html[data-theme="contrast"] .leaflet-tile {
+  filter: grayscale(1) contrast(1.25);
+}
+
+html[data-theme="contrast"] .chip,
+html[data-theme="contrast"] .btn,
+html[data-theme="contrast"] .card,
+html[data-theme="contrast"] .stat,
+html[data-theme="contrast"] input[type=text],
+html[data-theme="contrast"] input[type=password],
+html[data-theme="contrast"] input[type=number],
+html[data-theme="contrast"] select,
+html[data-theme="contrast"] .hbtn,
+html[data-theme="contrast"] .theme-sel,
+html[data-theme="contrast"] #zoomctl,
+html[data-theme="contrast"] .legend {
+  border-width: 2px;
+  border-style: solid;
+  border-color: #000;
+}
+
+html[data-theme="contrast"] input:focus, html[data-theme="contrast"] select:focus {
+  outline: 3px solid var(--focus-ring-color);
+  outline-offset: 1px;
+}
+
+html[data-theme="contrast"] .tag {
+  border: 1px solid #000;
+}
+
+html[data-theme="contrast"] .tag.pending {
+  background: #fff;
+  color: #3b0f8f;
+}
+
+html[data-theme="contrast"] .tag.reduced {
+  background: #fff;
+  color: #7a3c00;
+}
+
+html[data-theme="contrast"] .tag.newl {
+  background: #fff;
+  color: #004d1a;
+}
+
+html[data-theme="contrast"] .tag.geo {
+  background: #fff;
+  color: #a80000;
+}
+
+html[data-theme="contrast"] .cmp.below {
+  background: #fff;
+  color: #004d1a;
+  border: 1px solid #004d1a;
+}
+
+html[data-theme="contrast"] .cmp.above {
+  background: #fff;
+  color: #a80000;
+  border: 1px solid #a80000;
+}
+
+html[data-theme="contrast"] .cmp.at {
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+}
+
+html[data-theme="contrast"] .starbtn {
+  color: #595959;
+}
+
+html[data-theme="contrast"] .starbtn.on {
+  color: #7a3c00;
+}
+
+html[data-theme="contrast"] .hint,
+html[data-theme="contrast"] .dsub {
+  color: #262626;
+}
+
+html[data-theme="contrast"] .chip:focus-visible,
+html[data-theme="contrast"] .card:focus-visible,
+html[data-theme="contrast"] .btn:focus-visible {
+  outline-width: 3px;
+}
